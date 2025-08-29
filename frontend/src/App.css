@@ -1,0 +1,184 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom styles for the emergency responder app */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Status indicator colors */
+.status-available {
+  background-color: #10b981;
+}
+
+.status-busy {
+  background-color: #f59e0b;
+}
+
+.status-responding {
+  background-color: #ef4444;
+}
+
+.status-offline {
+  background-color: #6b7280;
+}
+
+/* Responder type colors */
+.type-firefighter {
+  color: #dc2626;
+}
+
+.type-paramedic {
+  color: #059669;
+}
+
+.type-police {
+  color: #2563eb;
+}
+
+/* Priority colors */
+.priority-critical {
+  background-color: #fef2f2;
+  color: #991b1b;
+}
+
+.priority-high {
+  background-color: #fff7ed;
+  color: #9a3412;
+}
+
+.priority-medium {
+  background-color: #fefce8;
+  color: #a16207;
+}
+
+.priority-low {
+  background-color: #f0fdf4;
+  color: #166534;
+}
+
+/* Map popup customization */
+.leaflet-popup-content {
+  margin: 8px 12px;
+  line-height: 1.4;
+}
+
+.leaflet-popup-content strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* Responsive design improvements */
+@media (max-width: 768px) {
+  .grid-cols-1.lg\\:grid-cols-3 {
+    grid-template-columns: 1fr;
+  }
+  
+  .lg\\:col-span-2 {
+    grid-column: span 1;
+  }
+  
+  .lg\\:h-\\[600px\\] {
+    height: 400px;
+  }
+}
+
+/* Loading states */
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Custom scrollbar for lists */
+.max-h-64::-webkit-scrollbar {
+  width: 4px;
+}
+
+.max-h-64::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+.max-h-64::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 2px;
+}
+
+.max-h-64::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Animation for real-time updates */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Button hover effects */
+button:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease-in-out;
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Focus states for accessibility */
+button:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  ring: 2px;
+  ring-color: #3b82f6;
+  border-color: #3b82f6;
+}
